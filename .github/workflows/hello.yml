@@ -1,6 +1,10 @@
 name: Hello CI
 
-on: push
+on: 
+  push:
+    branches: 
+      - main
+  workflow_dispatch:
 
 jobs:
   dire-bonjour:
