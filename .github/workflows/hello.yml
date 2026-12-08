@@ -8,3 +8,5 @@ jobs:
     steps:
       - name: Premier message
         run: echo "Bonjour depuis GitHub Actions !"
+      - name: Date et Heure
+        run: echo "$(date '+%d/%m/%Y %H:%M:%S')"
