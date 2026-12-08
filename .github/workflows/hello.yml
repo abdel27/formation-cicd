@@ -12,3 +12,6 @@ jobs:
         run: echo "$(date '+%d/%m/%Y %H:%M:%S')"
       - name: Liste des fichiers et dossiers
         run: ls -la
+      - name: Systeme
+        run: uname -s
+      
